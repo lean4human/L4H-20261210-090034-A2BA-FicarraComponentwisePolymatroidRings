@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-090034-A2BA-FicarraComponentwisePolymatroidRings",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $K$ be any field and $P$ a componentwise discrete polymatroid on $[n]$, with $n\\ge 1$. Must each of the following three $K$-algebras be normal? Must each be Cohen–Macaulay?\n\n$$\n\\begin{aligned}\nK[P] &= K[x^a t\\mid a\\in P],\\\\\nK[F(P)] &= K[x^a t\\mid a\\in F(P)],\\\\\n\\mathcal{R}(I(P)) &= \\bigoplus_{k\\ge 0} I(P)^k t^k.\n\\end{aligned}\n$$",
+          "title": "Normality and Cohen–Macaulayness of componentwise discrete polymatroid rings (Ficarra Question 4.3)",
+          "value": "The question asks whether the positive results for ordinary discrete polymatroids extend to facet monomials of mixed degrees in the full, base and Rees algebras."
+        },
+        "zh": {
+          "statement": "设 $K$ 为任意域，$P$ 为 $[n]$ 上的分次离散多拟阵，其中 $n\\ge 1$。下列三个 $K$-代数是否各自都是正规的？它们是否各自都是 Cohen–Macaulay 环？\n\n$$\n\\begin{aligned}\nK[P] &= K[x^a t\\mid a\\in P],\\\\\nK[F(P)] &= K[x^a t\\mid a\\in F(P)],\\\\\n\\mathcal{R}(I(P)) &= \\bigoplus_{k\\ge 0} I(P)^k t^k.\n\\end{aligned}\n$$",
+          "title": "分次离散多拟阵环的正规性与 Cohen–Macaulay 性（Ficarra 问题 4.3）",
+          "value": "普通离散多拟阵的三种代数已知都具有这两种性质。此题询问允许极大面单项式具有不同次数后，这些性质是否仍然成立。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Antonino Ficarra"
+        ],
+        "locator": "arXiv:2312.13006v2, §4, Question 4.3, printed and PDF p. 7, including the three displayed ring definitions immediately above it. The definitions of a simplicial multicomplex, its facets and facet ideal, and a componentwise discrete polymatroid are on p. 6.",
+        "path": "README.md",
+        "prior_credit": "Ficarra records the affirmative answers for ordinary discrete polymatroids on p. 7. The pinned TrureTuring literature note gives counterexamples over every field to each of the three normality assertions and each of the three Cohen–Macaulay assertions.",
+        "revision": "3e2c975d57a1d2fef71b19ddde63f0104e0cd8b2",
+        "sha256": "08475b379c226f39e22aa3427f4d9df4148ee398513eba862e96b74763fafabd"
+      },
+      "state": "preparing",
+      "target_digest": "a995b9820bea9580dcad65a380b4f73f5acdf35dd375fc2f8c3b1eaabbe5af89"
+    }
+  }
 }
