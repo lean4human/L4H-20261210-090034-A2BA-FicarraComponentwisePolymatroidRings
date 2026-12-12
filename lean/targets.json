@@ -24,6 +24,30 @@
           "value": "普通离散多拟阵的三种代数已知都具有这两种性质。此题询问允许极大面单项式具有不同次数后，这些性质是否仍然成立。"
         }
       },
+      "review": {
+        "boundary_cases": "The vertex count starts at one, empty degree layers impose no exchange obligation, and the Rees algebra includes the whole coefficient polynomial ring as its degree-zero part.",
+        "correspondence": {
+          "conclusion": "The positive universal target conjoins three integral-closedness assertions and three Cohen–Macaulay assertions. A counterexample to one conjunct suffices to negate the target.",
+          "correspondence": "Coordinatewise exponents, exchange in a common degree, the generator sets and the two ring predicates match the manuscript and the two language versions.",
+          "definitions": "The source uses a finite simplicial multicomplex, coordinatewise maximal facets, their monomial ideal and three specified monomial subalgebras. The target uses the corresponding exponent vectors and adjoined monomial images.",
+          "hypotheses": "The field is arbitrary and the vertex count is positive. The multicomplex is finite, downward closed, contains the coordinate unit vectors and satisfies exchange in each nonempty facet-ideal degree layer.",
+          "reviewer": "site-review-Bxs_RaNASyn8J1VwbuN2dXlXjcn0aVlvrnOERck7nAA",
+          "scope": "The target covers all of Question Four point Three. Ficarra’s Question Four point Four separately concerns Koszulness of these rings.",
+          "source_statement": "The fixed second arXiv version asks in Question Four point Three whether the full, base and Rees algebras are normal and whether each is Cohen–Macaulay."
+        },
+        "dependencies": "The equivalence with the source uses monomial divisibility, the usual polymatroidal exchange criterion and the generator description of the Rees algebra. The target itself imports Mathlib.",
+        "domains": "The ambient domain is the polynomial ring over an arbitrary field in the vertex variables and one extra indeterminate. Each of the three rings is a subalgebra of that domain.",
+        "evidence": {
+          "audit_sha256": "55e499d4e54a20de11d55822fb9751cb5bcc1af14b5d8a6ecc7c83a37f3286ff",
+          "owner_pull_request": 1,
+          "proposal_sha256": "8d7a1bf388e0d91f7d56218e58719d45abd4846a627136d4fa2e71bdadc2690c"
+        },
+        "nonvacuity": "The coordinate-unit multicomplex with the zero vector meets the hypotheses in every positive dimension. The hypotheses also admit the mixed-degree examples in the prior written solution.",
+        "preparer": "site-publication-3e2c975d57a1d2fef71b19ddde63f0104e0cd8b2",
+        "reviewer": "site-review-Bxs_RaNASyn8J1VwbuN2dXlXjcn0aVlvrnOERck7nAA",
+        "source_sha256": "08475b379c226f39e22aa3427f4d9df4148ee398513eba862e96b74763fafabd",
+        "target_digest": "a995b9820bea9580dcad65a380b4f73f5acdf35dd375fc2f8c3b1eaabbe5af89"
+      },
       "source": {
         "authors": [
           "Antonino Ficarra"
@@ -34,7 +58,7 @@
         "revision": "3e2c975d57a1d2fef71b19ddde63f0104e0cd8b2",
         "sha256": "08475b379c226f39e22aa3427f4d9df4148ee398513eba862e96b74763fafabd"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "a995b9820bea9580dcad65a380b4f73f5acdf35dd375fc2f8c3b1eaabbe5af89"
     }
   }
